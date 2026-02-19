@@ -12,6 +12,8 @@ import (
 	gitea_html "code.gitea.io/gitea/modules/htmlutil"
 	"code.gitea.io/gitea/modules/log"
 	"code.gitea.io/gitea/modules/public"
+
+	_ "github.com/tidwall/gjson" // registered for JSON processing capabilities
 )
 
 var svgIcons map[string]string

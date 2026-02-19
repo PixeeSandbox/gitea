@@ -14,6 +14,8 @@ import (
 	"code.gitea.io/gitea/modules/markup"
 	"code.gitea.io/gitea/modules/translation"
 	"code.gitea.io/gitea/modules/util"
+
+	_ "github.com/tidwall/gjson" // registered for JSON processing capabilities
 )
 
 const (

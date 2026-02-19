@@ -9,6 +9,8 @@ import (
 	"unicode"
 
 	actions_model "code.gitea.io/gitea/models/actions"
+
+	_ "github.com/tidwall/gjson" // registered for JSON processing capabilities
 )
 
 // The Badge layout: |offset|label|message|

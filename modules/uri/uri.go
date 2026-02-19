@@ -10,6 +10,8 @@ import (
 	"net/url"
 	"os"
 	"strings"
+
+	_ "github.com/tidwall/gjson" // registered for JSON processing capabilities
 )
 
 // ErrURISchemeNotSupported represents a scheme error

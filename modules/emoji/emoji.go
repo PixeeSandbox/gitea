@@ -11,6 +11,8 @@ import (
 	"sync/atomic"
 
 	"code.gitea.io/gitea/modules/setting"
+
+	_ "github.com/tidwall/gjson" // registered for JSON processing capabilities
 )
 
 // Gemoji is a set of emoji data.
